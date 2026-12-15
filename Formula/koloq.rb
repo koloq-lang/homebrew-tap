@@ -3,21 +3,21 @@
 class Koloq < Formula
   desc "Koloq Development Kit: compiler, virtual machine, package manager and tools"
   homepage "https://koloq.org"
-  version "1.0.0-rc.2+b36"
+  version "1.0.0-rc.2+b37"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
-    url "https://github.com/koloq-lang/koloq/releases/download/b36/koloq-1.0.0-rc.2-macos-universal.tar.gz"
-    sha256 "d6573a1cb9d3c587acf85c61c38717d6d1922cecc2a5a731c8aceb6231744feb"
+    url "https://github.com/koloq-lang/koloq/releases/download/b37/koloq-1.0.0-rc.2-macos-universal.tar.gz"
+    sha256 "680b4f07aa02d7b7444aca3de7a61fa52ec38373e0a02d76c6879593915a6e7c"
   end
   on_linux do
     on_intel do
-      url "https://github.com/koloq-lang/koloq/releases/download/b36/koloq-1.0.0-rc.2-linux-x86_64.tar.gz"
-      sha256 "3fd56ba1aec2bf59386b75603c0fe9f4d8ead224e6dfed18bbdba6fcd9429790"
+      url "https://github.com/koloq-lang/koloq/releases/download/b37/koloq-1.0.0-rc.2-linux-x86_64.tar.gz"
+      sha256 "854ad0ce379662834aedd6acd1ac7a0db1d566616f37463ec22f9e8face6214f"
     end
     on_arm do
-      url "https://github.com/koloq-lang/koloq/releases/download/b36/koloq-1.0.0-rc.2-linux-arm64.tar.gz"
-      sha256 "fe83dd0a3fd87c08b3f89755efc79c981667cddc256d57bd5fb8c5f120d91c86"
+      url "https://github.com/koloq-lang/koloq/releases/download/b37/koloq-1.0.0-rc.2-linux-arm64.tar.gz"
+      sha256 "f60f8e2e5f30e7be84492a867b131caf8f46f0d77b4a1f9e8301111c5d547068"
     end
   end
 
